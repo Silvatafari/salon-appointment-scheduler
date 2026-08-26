@@ -188,12 +188,6 @@ ALTER TABLE ONLY public.services ALTER COLUMN service_id SET DEFAULT nextval('pu
 INSERT INTO public.services VALUES (1, 'cut');
 INSERT INTO public.services VALUES (2, 'color');
 INSERT INTO public.services VALUES (3, 'perm');
-INSERT INTO public.services VALUES (4, 'cut');
-INSERT INTO public.services VALUES (5, 'color');
-INSERT INTO public.services VALUES (6, 'perm');
-INSERT INTO public.services VALUES (7, 'cut');
-INSERT INTO public.services VALUES (8, 'color');
-INSERT INTO public.services VALUES (9, 'perm');
 
 
 --
@@ -214,7 +208,7 @@ SELECT pg_catalog.setval('public.customers_customer_id_seq', 1, false);
 -- Name: services_service_id_seq; Type: SEQUENCE SET; Schema: public; Owner: freecodecamp
 --
 
-SELECT pg_catalog.setval('public.services_service_id_seq', 9, true);
+SELECT pg_catalog.setval('public.services_service_id_seq', 4, false);
 
 
 --
